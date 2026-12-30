@@ -1,0 +1,16 @@
+{
+  "bits": 4,
+  "x_scale_exp": -3,
+  "w1_scale_exp": -3,
+  "hidden_scale_exp": 1,
+  "w2_scale_exp": -3,
+  "bias1_scale_exp": -6,
+  "bias2_scale_exp": -2,
+  "logit_scale_exp": -2,
+  "hidden_right_shift": 7,
+  "zero_point": 0,
+  "quantization_rounding": "nearest, ties to even",
+  "hidden_rounding": "nearest, ties up after ReLU",
+  "argmax_ties": "lowest class index",
+  "accumulator_bits": 32
+}
