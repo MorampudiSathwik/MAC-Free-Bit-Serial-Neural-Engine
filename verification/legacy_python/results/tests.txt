@@ -1,0 +1,15 @@
+test_saved_rtl_vectors (test_integration.TestIntegration.test_saved_rtl_vectors) ... ok
+test_bad_length (test_modules.TestM1Memory.test_bad_length) ... ok
+test_input_lanes (test_modules.TestM1Memory.test_input_lanes) ... ok
+test_exhaustive_int4_weights (test_modules.TestM2PE.test_exhaustive_int4_weights) ... ok
+test_int8_edges (test_modules.TestM2PE.test_int8_edges) ... ok
+test_skip_and_overflow (test_modules.TestM2PE.test_skip_and_overflow) ... ok
+test_capture_holds (test_modules.TestM3Precision.test_capture_holds) ... ok
+test_clamp_and_shift (test_modules.TestM4Activation.test_clamp_and_shift) ... ok
+test_signed_argmax_tie (test_modules.TestM4Activation.test_signed_argmax_tie) ... ok
+test_counts_packet (test_modules.TestM5Demo.test_counts_packet) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.055s
+
+OK

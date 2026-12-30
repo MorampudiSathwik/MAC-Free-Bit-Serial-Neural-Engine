@@ -1,0 +1,53 @@
+
+====================================================
+M1 - MEMORY AND SERIALIZER
+====================================================
+Input packed word: 0x0803, mode INT4
+Selected activation byte: 3
+Feature 0 weights, lanes 0..15: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+Bit-plane 0: 0xAAAA
+M1 PASS
+
+====================================================
+M2 - BIT-SERIAL PROCESSING ELEMENT
+====================================================
+Input x = 3 weight = -2 bits = 4
+bit 0: value=0, contribution=0, accumulator=0
+bit 1: value=1, contribution=6, accumulator=6
+bit 2: value=1, contribution=12, accumulator=18
+bit 3: value=1, contribution=-24, accumulator=-6
+Final product: -6
+16 lane outputs with bias 10: [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+M2 PASS
+
+====================================================
+M3 - PRECISION CONTROLLER
+====================================================
+cycle=1 SW0=1 capture=0 mode=INT4
+cycle=2 SW0=1 capture=0 mode=INT4
+cycle=3 SW0=1 capture=1 mode=INT8
+cycle=4 SW0=0 capture=0 mode=INT8
+cycle=5 SW0=0 capture=0 mode=INT8
+cycle=6 SW0=0 capture=1 mode=INT4
+M3 PASS
+
+====================================================
+M4 - ACTIVATION AND ARGMAX
+====================================================
+Accumulator inputs: [-5, 0, 6, 100]
+Shift=1, INT4 hidden: [0, 0, 3, 7]
+Logits: [-2, 9, 9, 1]
+Predicted class: 1
+M4 PASS
+
+====================================================
+M5 - DEMO AND COUNTERS
+====================================================
+Input: INT4 prediction=7 label=7 cycles=1168
+Correct, total: (1, 1)
+Second input: prediction=2 label=3
+Correct, total: (1, 2)
+Packet first 5 words: [2, 1168, 1, 2, 4]
+Packet word count: 32
+End marker: 0x50533421
+M5 PASS

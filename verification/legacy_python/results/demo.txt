@@ -1,0 +1,12 @@
+INT4 skip: label=7 prediction=7 cycles_est=1168 correct=1/1
+  logits: [2, -27, 18, 36, -14, 11, -95, 66, 2, 4]
+  hidden: [2, 0, 4, 6, 5, 0, 0, 0, 3, 6, 0, 1, 4, 0, 4, 0]
+INT4 dense: label=7 prediction=7 cycles_est=3208 correct=2/2
+  logits: [2, -27, 18, 36, -14, 11, -95, 66, 2, 4]
+  hidden: [2, 0, 4, 6, 5, 0, 0, 0, 3, 6, 0, 1, 4, 0, 4, 0]
+INT8 skip: label=7 prediction=7 cycles_est=1690 correct=1/1
+  logits: [171, -1208, 867, 1476, -1248, 151, -3019, 2663, 74, 373]
+  hidden: [9, 0, 18, 29, 20, 0, 0, 0, 12, 27, 2, 5, 17, 0, 21, 0]
+INT8 dense: label=7 prediction=7 cycles_est=6408 correct=2/2
+  logits: [171, -1208, 867, 1476, -1248, 151, -3019, 2663, 74, 373]
+  hidden: [9, 0, 18, 29, 20, 0, 0, 0, 12, 27, 2, 5, 17, 0, 21, 0]
