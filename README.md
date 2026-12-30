@@ -1,4 +1,4 @@
-# MAC-Free Bit-Serial Neural Computation Engine | 
+# MAC-Free Bit-Serial Neural Computation Engine
 
 An FPGA neural-network accelerator for handwritten digit recognition on the
 Digilent ZedBoard (Zynq-7000 XC7Z020). The 784 → 16 → 10 MLP uses 16
