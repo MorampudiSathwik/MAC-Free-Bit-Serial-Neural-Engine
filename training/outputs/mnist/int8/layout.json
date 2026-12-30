@@ -1,0 +1,34 @@
+{
+  "model": [
+    784,
+    16,
+    10
+  ],
+  "precision": 8,
+  "test_samples": 10000,
+  "mem_samples": 100,
+  "weights_l1_dma": {
+    "shape_words": [
+      4,
+      784
+    ],
+    "word_count": 3136,
+    "bytes": 12544
+  },
+  "weights_l2_dma": {
+    "shape_words": [
+      3,
+      16
+    ],
+    "word_count": 48,
+    "bytes": 192
+  },
+  "weights_word_layout": "lane0 bits 7:0, lane1 15:8, lane2 23:16, lane3 31:24; little-endian; group major then feature",
+  "int4_representation": "signed INT4 in sign-extended int8 byte; serializer consumes lower 4 bits",
+  "input_dma": "sample-major, 784 contiguous signed bytes per image, 196 32-bit beats",
+  "bias_dma": "signed little-endian int32, neuron order, padded to four lanes",
+  "output_logits": "sample-major, 10 signed little-endian int32 per image",
+  "mem_format": "one hexadecimal word per line; row-major; two's complement",
+  "layer2_dummy_lanes": "group index 2, lanes 2 and 3; mask them in RTL",
+  "sample0_trace": "PE0 layer1, one row per bit cycle, no load/FSM cycles"
+}
